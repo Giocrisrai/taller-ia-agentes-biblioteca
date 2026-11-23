@@ -1,5 +1,7 @@
 # Taller de IA aplicando agentes — Bibliotecas DUOC UC
 
+> **English summary.** Hands-on AI agents workshop for the Duoc UC library network: two practical Colab sessions, a graded assignment and the slides. The rest of this document is in Spanish.
+
 Material completo de las **dos sesiones prácticas** y la **tarea evaluada** que siguen a la
 sesión teórica *Introducción a la IA Aplicando Agentes*.
 
