@@ -1,0 +1,10 @@
+version: 2
+updates:
+  # Las acciones van fijadas por SHA: Dependabot propone las versiones nuevas en un solo PR.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
